@@ -184,4 +184,8 @@ Las pruebas usan certificados temporales, servidores reales HTTPS/mTLS y el agen
 
 ## Autor
 
-Emanuel Duarte · [em4nu3i69dll](https://github.com/em4nu3i69dll)
+Emanuel Nazareno Duarte (EM4NU3L69dll) · [em4nu3i69dll](https://github.com/em4nu3i69dll)
+
+## Autoría y derechos
+
+Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Se conserva la licencia y los permisos de uso ya publicados. [Alcance y condiciones](AUTORIA.md).
